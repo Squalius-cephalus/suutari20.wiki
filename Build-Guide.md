@@ -1,5 +1,7 @@
 ## Build Guide
 
+**This guide is currently quite brief. More information may be added later.**
+
 Most of the parts can be sourced from Aliexpress. The case is designed to be printed with an FDM printer; PLA or PETG works well.
 
 **Bill of materials**
