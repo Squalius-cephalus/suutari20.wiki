@@ -14,7 +14,7 @@ Build guide and bill of materials can be found [here.](https://github.com/Squali
 ### MX Module
 ![MX_Module](https://github.com/user-attachments/assets/4bcb7425-48d0-4ca6-be77-64bee7996db3)
 
-[Build guide and info](https://github.com/Squalius-cephalus/suutari20/wiki/TRRS-Splitter)
+[Build guide and info](https://github.com/Squalius-cephalus/suutari20/wiki/MX-Module)
 
 # Designing your own module
 
